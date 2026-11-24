@@ -1,3 +1,5 @@
+> **This project moved to [visual-agent-v2/v1](https://github.com/zelihaguven/visual-agent-v2/tree/main/v1).** This repository is archived and read-only. New work happens in the new location, which keeps the full commit history.
+
 # Visual Agent
 
 Atölye ustaları ve kalite ekibi için **manuel tabanlı soru-cevap sistemi.** Kullanıcı yazarak ya da konuşarak soru sorar ("Ceketin dış dikişlerinde inç başına kaç dikiş olmalı?", "S-7300A'da E050 hatası ne demek?"). Sistem cevabı marka şartnamelerinden ve makine kılavuzlarından bulur, **kaynağa dayalı** bir cevap yazar, bilginin geçtiği **sayfayı vurgulu olarak** gösterir ve cevabı **sesli** okur. Emin değilse tahmin etmez: Ya netleştirme sorusu sorar ya da "bulunamadı" der.
